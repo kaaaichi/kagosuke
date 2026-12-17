@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light dark;
+  --text: #1b1b1b;
+  --sub: #5a5a5f;
+  --paper: #f3faf4;
+  --accent: #237a2e;
+  --line: #d5e6d7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f2f2f2;
+    --sub: #b0b0b6;
+    --paper: #161616;
+    --accent: #5fd06c;
+    --line: #2e3a30;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+header { border-bottom: 3px solid var(--accent); margin-bottom: 1.5rem; }
+header p { margin: 0; color: var(--sub); font-size: 0.9rem; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: 0.2rem 0 0.8rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.6rem; padding-left: 0.6rem; border-left: 4px solid var(--accent); }
+h3 { font-size: 1.05rem; margin: 1.6rem 0 0.4rem; }
+a { color: var(--accent); }
+ul { padding-left: 1.3rem; }
+li { margin: 0.2rem 0; }
+table { border-collapse: collapse; width: 100%; margin: 0.8rem 0; font-size: 0.95rem; }
+th, td { border: 1px solid var(--line); padding: 0.5rem 0.6rem; text-align: left; vertical-align: top; }
+th { width: 30%; font-weight: 600; }
+.note { color: var(--sub); font-size: 0.92rem; }
+.todo { background: #fff3c4; color: #1b1b1b; padding: 0 0.2rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--sub); font-size: 0.9rem; }
